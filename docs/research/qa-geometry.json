@@ -1,0 +1,5448 @@
+{
+  "desktop": {
+    "probes": {
+      "orig": 17158,
+      "clone": 17158
+    },
+    "positions": [
+      0,
+      2323,
+      4645,
+      6968,
+      9290,
+      11613,
+      13935,
+      16258
+    ],
+    "orig": {
+      "docH": 17158,
+      "maxScroll": 16258,
+      "errors": [],
+      "positions": {
+        "0": {
+          "scrollY": 0
+        },
+        "2323": {
+          "scrollY": 2323
+        },
+        "4645": {
+          "scrollY": 4645
+        },
+        "6968": {
+          "scrollY": 6968
+        },
+        "9290": {
+          "scrollY": 9290
+        },
+        "11613": {
+          "scrollY": 11613
+        },
+        "13935": {
+          "scrollY": 13935
+        },
+        "16258": {
+          "scrollY": 16258
+        }
+      },
+      "menuOpen": null
+    },
+    "clone": {
+      "docH": 17158,
+      "maxScroll": 16258,
+      "errors": [],
+      "positions": {
+        "0": {
+          "scrollY": 0,
+          ".hero-stage": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 6750,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -1440,
+            "y": -1440,
+            "w": 4320,
+            "h": 2340,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": 107.5,
+            "y": 72,
+            "w": 1225,
+            "h": 882,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 48,
+            "y": 430.9,
+            "w": 144,
+            "h": 211.1,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 1195.9,
+            "y": 547.6,
+            "w": 168,
+            "h": 141.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 273.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": 1440,
+            "y": 0,
+            "w": 2331.3,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 1440, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": 0,
+            "y": 0,
+            "w": 5472,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": 6750,
+            "w": 1440,
+            "h": 2124,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "clipPath": "",
+            "visibility": "hidden"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": 6750,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": 8874,
+            "w": 1440,
+            "h": 6480,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 0,
+            "y": 8874,
+            "w": 1440,
+            "h": 422.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 47.9,
+            "y": 9503,
+            "w": 254.5,
+            "h": 190.9,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": 9681.8,
+            "w": 1440,
+            "h": 92.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": 13812,
+            "w": 1440,
+            "h": 1542,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": 13812,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px 100.5%, 100% 100.5%, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 47.5,
+            "y": 13908,
+            "w": 1345,
+            "h": 129.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 47.5,
+            "y": 14059.4,
+            "w": 1345,
+            "h": 478.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": 15354,
+            "w": 1440,
+            "h": 904,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 305,
+            "y": 15462,
+            "w": 830,
+            "h": 259.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": 15685.2,
+            "w": 1440,
+            "h": 504,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -0.3,
+            "y": 15685.2,
+            "w": 11860,
+            "h": 504,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -0.26496, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 16258,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 385.9,
+            "y": 16535.9,
+            "w": 667.6,
+            "h": 235.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 0,
+            "y": 16819.9,
+            "w": 1440,
+            "h": 89,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 1051,
+            "y": 16258,
+            "w": 684,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 16,
+            "y": 16274,
+            "w": 310,
+            "h": 868,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 105.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 1376,
+            "y": 836,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        },
+        "2323": {
+          "scrollY": 2323,
+          ".hero-stage": {
+            "x": 0,
+            "y": -2323,
+            "w": 1440,
+            "h": 6750,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -2182.9,
+            "y": -3396.7,
+            "w": 4871.6,
+            "h": 3732.7,
+            "opacity": "1",
+            "transform": "matrix(0.93358, -0.358368, 0.358368, 0.93358, 0, -1080)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": 217.7,
+            "y": 221,
+            "w": 1004.5,
+            "h": 723.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 80.4,
+            "y": 515.3,
+            "w": 118.1,
+            "h": 173.1,
+            "opacity": "0",
+            "transform": "matrix(0.82, 0, 0, 0.82, 32.4, 84.4)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 1195.9,
+            "y": 547.6,
+            "w": 168,
+            "h": 141.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 273.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": -366.8,
+            "y": 0,
+            "w": 2331.3,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -366.829, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": -813,
+            "y": 0,
+            "w": 5472,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -813.05, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": 4427,
+            "w": 1440,
+            "h": 2124,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "clipPath": "",
+            "visibility": "hidden"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": 4427,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": 6551,
+            "w": 1440,
+            "h": 6480,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 0,
+            "y": 6551,
+            "w": 1440,
+            "h": 422.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 47.9,
+            "y": 7242.9,
+            "w": 254.5,
+            "h": 128,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": 7358.8,
+            "w": 1440,
+            "h": 92.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": 11489,
+            "w": 1440,
+            "h": 1542,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": 11489,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px 100.5%, 100% 100.5%, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 47.5,
+            "y": 11585,
+            "w": 1345,
+            "h": 129.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 47.5,
+            "y": 11736.4,
+            "w": 1345,
+            "h": 478.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": 13031,
+            "w": 1440,
+            "h": 904,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 305,
+            "y": 13139,
+            "w": 830,
+            "h": 259.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": 13362.2,
+            "w": 1440,
+            "h": 504,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -0.3,
+            "y": 13362.2,
+            "w": 11860,
+            "h": 504,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -0.26496, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 13935,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 385.9,
+            "y": 14212.9,
+            "w": 667.6,
+            "h": 235.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 0,
+            "y": 14496.9,
+            "w": 1440,
+            "h": 89,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 1051,
+            "y": 13935,
+            "w": 684,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 16,
+            "y": 13951,
+            "w": 310,
+            "h": 868,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 105.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 1376,
+            "y": 836,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        },
+        "4645": {
+          "scrollY": 4645,
+          ".hero-stage": {
+            "x": 0,
+            "y": -4645,
+            "w": 1440,
+            "h": 6750,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -2182.9,
+            "y": -3396.7,
+            "w": 4871.6,
+            "h": 3732.7,
+            "opacity": "1",
+            "transform": "matrix(0.93358, -0.358368, 0.358368, 0.93358, 0, -1080)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": 217.7,
+            "y": 221,
+            "w": 1004.5,
+            "h": 723.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 80.4,
+            "y": 515.3,
+            "w": 118.1,
+            "h": 173.1,
+            "opacity": "0",
+            "transform": "matrix(0.82, 0, 0, 0.82, 32.4, 84.4)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 1195.9,
+            "y": 547.6,
+            "w": 168,
+            "h": 141.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 273.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": -2172.9,
+            "y": 0,
+            "w": 2331.3,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -2172.88, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": -1625.8,
+            "y": 0,
+            "w": 5472,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -1625.75, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": 2105,
+            "w": 1440,
+            "h": 2124,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "clipPath": "",
+            "visibility": "hidden"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": 2105,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": 4229,
+            "w": 1440,
+            "h": 6480,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 0,
+            "y": 4229,
+            "w": 1440,
+            "h": 422.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 47.9,
+            "y": 4920.9,
+            "w": 254.5,
+            "h": 128,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": 5036.8,
+            "w": 1440,
+            "h": 92.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": 9167,
+            "w": 1440,
+            "h": 1542,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": 9167,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px 100.5%, 100% 100.5%, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 47.5,
+            "y": 9263,
+            "w": 1345,
+            "h": 129.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 47.5,
+            "y": 9414.4,
+            "w": 1345,
+            "h": 478.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": 10709,
+            "w": 1440,
+            "h": 904,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 305,
+            "y": 10817,
+            "w": 830,
+            "h": 259.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": 11040.2,
+            "w": 1440,
+            "h": 504,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -0.3,
+            "y": 11040.2,
+            "w": 11860,
+            "h": 504,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -0.26496, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 11613,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 385.9,
+            "y": 11890.9,
+            "w": 667.6,
+            "h": 235.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 0,
+            "y": 12174.9,
+            "w": 1440,
+            "h": 89,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 1051,
+            "y": 11613,
+            "w": 684,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 16,
+            "y": 11629,
+            "w": 310,
+            "h": 868,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 105.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 1376,
+            "y": 836,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        },
+        "6968": {
+          "scrollY": 6968,
+          ".hero-stage": {
+            "x": 0,
+            "y": -6968,
+            "w": 1440,
+            "h": 6750,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -2182.9,
+            "y": -4514.7,
+            "w": 4871.6,
+            "h": 3732.7,
+            "opacity": "1",
+            "transform": "matrix(0.93358, -0.358368, 0.358368, 0.93358, 0, -1080)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": 217.7,
+            "y": -897,
+            "w": 1004.5,
+            "h": 723.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 80.4,
+            "y": -602.7,
+            "w": 118.1,
+            "h": 173.1,
+            "opacity": "0",
+            "transform": "matrix(0.82, 0, 0, 0.82, 32.4, 84.4)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 1195.9,
+            "y": -570.4,
+            "w": 168,
+            "h": 141.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": -1118,
+            "w": 1440,
+            "h": 273.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": -3810.1,
+            "y": -1118,
+            "w": 2331.3,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -3810.15, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": -1118,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": -2362.5,
+            "y": -1118,
+            "w": 5472,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -2362.5, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": -218,
+            "w": 1440,
+            "h": 2124,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": 1906,
+            "w": 1440,
+            "h": 6480,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 0,
+            "y": 1906,
+            "w": 1440,
+            "h": 422.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 47.9,
+            "y": 2597.9,
+            "w": 254.5,
+            "h": 128,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": 2713.8,
+            "w": 1440,
+            "h": 92.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": 6844,
+            "w": 1440,
+            "h": 1542,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": 6844,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px 100.5%, 100% 100.5%, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 47.5,
+            "y": 6940,
+            "w": 1345,
+            "h": 129.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 47.5,
+            "y": 7091.4,
+            "w": 1345,
+            "h": 478.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": 8386,
+            "w": 1440,
+            "h": 904,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 305,
+            "y": 8494,
+            "w": 830,
+            "h": 259.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": 8717.2,
+            "w": 1440,
+            "h": 504,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -0.3,
+            "y": 8717.2,
+            "w": 11860,
+            "h": 504,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -0.26496, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 9290,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 385.9,
+            "y": 9567.9,
+            "w": 667.6,
+            "h": 235.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 0,
+            "y": 9851.9,
+            "w": 1440,
+            "h": 89,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 1051,
+            "y": 9290,
+            "w": 684,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 16,
+            "y": 9306,
+            "w": 310,
+            "h": 868,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 105.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 1376,
+            "y": 836,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        },
+        "9290": {
+          "scrollY": 9290,
+          ".hero-stage": {
+            "x": 0,
+            "y": -9290,
+            "w": 1440,
+            "h": 6750,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -2182.9,
+            "y": -6836.7,
+            "w": 4871.6,
+            "h": 3732.7,
+            "opacity": "1",
+            "transform": "matrix(0.93358, -0.358368, 0.358368, 0.93358, 0, -1080)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": 217.7,
+            "y": -3219,
+            "w": 1004.5,
+            "h": 723.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 80.4,
+            "y": -2924.7,
+            "w": 118.1,
+            "h": 173.1,
+            "opacity": "0",
+            "transform": "matrix(0.82, 0, 0, 0.82, 32.4, 84.4)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 1195.9,
+            "y": -2892.4,
+            "w": 168,
+            "h": 141.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": -3440,
+            "w": 1440,
+            "h": 273.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": -3810.1,
+            "y": -3440,
+            "w": 2331.3,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -3810.15, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": -3440,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": -2362.5,
+            "y": -3440,
+            "w": 5472,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -2362.5, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": -2540,
+            "w": 1440,
+            "h": 2124,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": -900,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0.537778",
+            "transform": "matrix(1, 0, 0, 1, 0, -900)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": -1316,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": -416,
+            "w": 1440,
+            "h": 6480,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 422.6,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 47.9,
+            "y": 671,
+            "w": 254.5,
+            "h": 149,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": 807.8,
+            "w": 1440,
+            "h": 92.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": 4522,
+            "w": 1440,
+            "h": 1542,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": 4522,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px 100.5%, 100% 100.5%, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 47.5,
+            "y": 4618,
+            "w": 1345,
+            "h": 129.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 47.5,
+            "y": 4769.4,
+            "w": 1345,
+            "h": 478.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": 6064,
+            "w": 1440,
+            "h": 904,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 305,
+            "y": 6172,
+            "w": 830,
+            "h": 259.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": 6395.2,
+            "w": 1440,
+            "h": 504,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -0.3,
+            "y": 6395.2,
+            "w": 11860,
+            "h": 504,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -0.26496, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 6968,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 385.9,
+            "y": 7245.9,
+            "w": 667.6,
+            "h": 235.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 0,
+            "y": 7529.9,
+            "w": 1440,
+            "h": 89,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 1051,
+            "y": 6968,
+            "w": 684,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 16,
+            "y": 6984,
+            "w": 310,
+            "h": 868,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 105.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 1376,
+            "y": 836,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        },
+        "11613": {
+          "scrollY": 11613,
+          ".hero-stage": {
+            "x": 0,
+            "y": -11613,
+            "w": 1440,
+            "h": 6750,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -2182.9,
+            "y": -9159.7,
+            "w": 4871.6,
+            "h": 3732.7,
+            "opacity": "1",
+            "transform": "matrix(0.93358, -0.358368, 0.358368, 0.93358, 0, -1080)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": 217.7,
+            "y": -5542,
+            "w": 1004.5,
+            "h": 723.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 80.4,
+            "y": -5247.7,
+            "w": 118.1,
+            "h": 173.1,
+            "opacity": "0",
+            "transform": "matrix(0.82, 0, 0, 0.82, 32.4, 84.4)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 1195.9,
+            "y": -5215.4,
+            "w": 168,
+            "h": 141.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": -5763,
+            "w": 1440,
+            "h": 273.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": -3810.1,
+            "y": -5763,
+            "w": 2331.3,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -3810.15, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": -5763,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": -2362.5,
+            "y": -5763,
+            "w": 5472,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -2362.5, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": -4863,
+            "w": 1440,
+            "h": 2124,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": -900,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, -900)",
+            "clipPath": "",
+            "visibility": "hidden"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": -3639,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": -2739,
+            "w": 1440,
+            "h": 6480,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 422.6,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 47.9,
+            "y": 671,
+            "w": 254.5,
+            "h": 149,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": 807.8,
+            "w": 1440,
+            "h": 92.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": 2199,
+            "w": 1440,
+            "h": 1542,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": 2199,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px 100.5%, 100% 100.5%, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 47.5,
+            "y": 2295,
+            "w": 1345,
+            "h": 129.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 47.5,
+            "y": 2446.4,
+            "w": 1345,
+            "h": 478.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": 3741,
+            "w": 1440,
+            "h": 904,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 305,
+            "y": 3849,
+            "w": 830,
+            "h": 259.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": 4072.2,
+            "w": 1440,
+            "h": 504,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -0.3,
+            "y": 4072.2,
+            "w": 11860,
+            "h": 504,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -0.26496, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 4645,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 385.9,
+            "y": 4922.9,
+            "w": 667.6,
+            "h": 235.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 0,
+            "y": 5206.9,
+            "w": 1440,
+            "h": 89,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 1051,
+            "y": 4645,
+            "w": 684,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 16,
+            "y": 4661,
+            "w": 310,
+            "h": 868,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 105.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 1376,
+            "y": 836,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        },
+        "13935": {
+          "scrollY": 13935,
+          ".hero-stage": {
+            "x": 0,
+            "y": -13935,
+            "w": 1440,
+            "h": 6750,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -2182.9,
+            "y": -11481.7,
+            "w": 4871.6,
+            "h": 3732.7,
+            "opacity": "1",
+            "transform": "matrix(0.93358, -0.358368, 0.358368, 0.93358, 0, -1080)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": 217.7,
+            "y": -7864,
+            "w": 1004.5,
+            "h": 723.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 80.4,
+            "y": -7569.7,
+            "w": 118.1,
+            "h": 173.1,
+            "opacity": "0",
+            "transform": "matrix(0.82, 0, 0, 0.82, 32.4, 84.4)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 1195.9,
+            "y": -7537.4,
+            "w": 168,
+            "h": 141.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": -8085,
+            "w": 1440,
+            "h": 273.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": -3810.1,
+            "y": -8085,
+            "w": 2331.3,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -3810.15, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": -8085,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": -2362.5,
+            "y": -8085,
+            "w": 5472,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -2362.5, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": -7185,
+            "w": 1440,
+            "h": 2124,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": -900,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, -900)",
+            "clipPath": "",
+            "visibility": "hidden"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": -5961,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": -5061,
+            "w": 1440,
+            "h": 6480,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 39.2,
+            "y": 11.5,
+            "w": 1361.7,
+            "h": 399.6,
+            "opacity": "1",
+            "transform": "matrix(0.9456, 0, 0, 0.9456, 0, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 47.9,
+            "y": 671,
+            "w": 254.5,
+            "h": 149,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": 807.8,
+            "w": 1440,
+            "h": 92.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": -123,
+            "w": 1440,
+            "h": 1542,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px 326.7px, 100% 41.8px, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 47.5,
+            "y": 96,
+            "w": 1345,
+            "h": 129.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 47.5,
+            "y": 247.4,
+            "w": 1345,
+            "h": 478.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": 1419,
+            "w": 1440,
+            "h": 904,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 305,
+            "y": 1527,
+            "w": 830,
+            "h": 259.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": 1750.2,
+            "w": 1440,
+            "h": 504,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -0.3,
+            "y": 1750.2,
+            "w": 11860,
+            "h": 504,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -0.26496, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 2323,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 385.9,
+            "y": 2600.9,
+            "w": 667.6,
+            "h": 235.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 0,
+            "y": 2884.9,
+            "w": 1440,
+            "h": 89,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 1051,
+            "y": 2323,
+            "w": 684,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 16,
+            "y": 2339,
+            "w": 310,
+            "h": 868,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 105.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 1376,
+            "y": 836,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        },
+        "16258": {
+          "scrollY": 16258,
+          ".hero-stage": {
+            "x": 0,
+            "y": -16258,
+            "w": 1440,
+            "h": 6750,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -2182.9,
+            "y": -13804.7,
+            "w": 4871.6,
+            "h": 3732.7,
+            "opacity": "1",
+            "transform": "matrix(0.93358, -0.358368, 0.358368, 0.93358, 0, -1080)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": 217.7,
+            "y": -10187,
+            "w": 1004.5,
+            "h": 723.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 80.4,
+            "y": -9892.7,
+            "w": 118.1,
+            "h": 173.1,
+            "opacity": "0",
+            "transform": "matrix(0.82, 0, 0, 0.82, 32.4, 84.4)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 1195.9,
+            "y": -9860.4,
+            "w": 168,
+            "h": 141.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": -10408,
+            "w": 1440,
+            "h": 273.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": -3810.1,
+            "y": -10408,
+            "w": 2331.3,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -3810.15, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": -10408,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": -2362.5,
+            "y": -10408,
+            "w": 5472,
+            "h": 900,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -2362.5, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": -9508,
+            "w": 1440,
+            "h": 2124,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": -900,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, -900)",
+            "clipPath": "",
+            "visibility": "hidden"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": -8284,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": -7384,
+            "w": 1440,
+            "h": 6480,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 39.2,
+            "y": -1792.5,
+            "w": 1361.7,
+            "h": 399.6,
+            "opacity": "1",
+            "transform": "matrix(0.9456, 0, 0, 0.9456, 0, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 47.9,
+            "y": -1133,
+            "w": 254.5,
+            "h": 149,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": -996.2,
+            "w": 1440,
+            "h": 92.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": -2446,
+            "w": 1440,
+            "h": 1542,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": -1804,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px -2913.9px, 100% -4808.6px, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 47.5,
+            "y": -1708,
+            "w": 1345,
+            "h": 129.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 47.5,
+            "y": -1556.6,
+            "w": 1345,
+            "h": 478.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": -904,
+            "w": 1440,
+            "h": 904,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 305,
+            "y": -796,
+            "w": 830,
+            "h": 259.2,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": -572.8,
+            "w": 1440,
+            "h": 504,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -0.3,
+            "y": -572.8,
+            "w": 11860,
+            "h": 504,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -0.26496, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 385.9,
+            "y": 277.9,
+            "w": 667.6,
+            "h": 235.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 0,
+            "y": 561.9,
+            "w": 1440,
+            "h": 89,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 1051,
+            "y": 0,
+            "w": 684,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 16,
+            "y": 16,
+            "w": 310,
+            "h": 868,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 105.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 1376,
+            "y": 836,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        }
+      },
+      "menuOpen": {
+        "clipPath": "inset(0px)",
+        "ariaHidden": "false"
+      }
+    }
+  },
+  "mobile": {
+    "probes": {
+      "orig": 6922,
+      "clone": 6923
+    },
+    "positions": [
+      0,
+      868,
+      1737,
+      2605,
+      3473,
+      4341,
+      5210,
+      6078
+    ],
+    "orig": {
+      "docH": 6922,
+      "maxScroll": 6078,
+      "errors": [],
+      "positions": {
+        "0": {
+          "scrollY": 0
+        },
+        "868": {
+          "scrollY": 0
+        },
+        "1737": {
+          "scrollY": 1737
+        },
+        "2605": {
+          "scrollY": 2605
+        },
+        "3473": {
+          "scrollY": 3473
+        },
+        "4341": {
+          "scrollY": 4341
+        },
+        "5210": {
+          "scrollY": 5210
+        },
+        "6078": {
+          "scrollY": 6078
+        }
+      },
+      "menuOpen": null
+    },
+    "clone": {
+      "docH": 6923,
+      "maxScroll": 6079,
+      "errors": [],
+      "positions": {
+        "0": {
+          "scrollY": 0,
+          ".hero-stage": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 1648,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -844,
+            "y": -844,
+            "w": 2078,
+            "h": 1688,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": -309.6,
+            "y": 194.6,
+            "w": 1009.3,
+            "h": 726.7,
+            "opacity": "1",
+            "transform": "matrix(1.05, 0, 0, 1.05, 0, 60)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 284,
+            "y": 95,
+            "w": 56,
+            "h": 47.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": 1648,
+            "w": 390,
+            "h": 2532,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": 1648,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": 4180,
+            "w": 390,
+            "h": 805,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 0,
+            "y": 4250,
+            "w": 390,
+            "h": 91.3,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": 4985,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": 4985,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px 80px, 100% 0px, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 19.5,
+            "y": 5070.8,
+            "w": 351,
+            "h": 27.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 0,
+            "y": 5121.5,
+            "w": 390,
+            "h": 241.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": 5801,
+            "w": 390,
+            "h": 510,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 82.6,
+            "y": 5840,
+            "w": 224.8,
+            "h": 60.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": 5884.7,
+            "w": 390,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -0.1,
+            "y": 5884.7,
+            "w": 9363,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -0.067482, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 6311,
+            "w": 390,
+            "h": 612,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 24,
+            "y": 6475,
+            "w": 212,
+            "h": 258.9,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 24,
+            "y": 6766,
+            "w": 205,
+            "h": 65,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 211,
+            "y": 6335,
+            "w": 446,
+            "h": 587,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 74,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 326,
+            "y": 780,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        },
+        "868": {
+          "scrollY": 868,
+          ".hero-stage": {
+            "x": 0,
+            "y": -868,
+            "w": 390,
+            "h": 1648,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -844,
+            "y": -1884.8,
+            "w": 2078,
+            "h": 1688,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, -976.785)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": -222,
+            "y": 243.3,
+            "w": 834.1,
+            "h": 600.5,
+            "opacity": "1",
+            "transform": "matrix(1.05, 0, 0, 1.05, 0, 60)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 284,
+            "y": 31,
+            "w": 56,
+            "h": 47.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": 780,
+            "w": 390,
+            "h": 2532,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": 780,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": 3312,
+            "w": 390,
+            "h": 805,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 0,
+            "y": 3382,
+            "w": 390,
+            "h": 91.3,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": 4117,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": 4117,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px 80px, 100% 0px, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 19.5,
+            "y": 4202.8,
+            "w": 351,
+            "h": 27.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 0,
+            "y": 4253.5,
+            "w": 390,
+            "h": 241.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": 4933,
+            "w": 390,
+            "h": 510,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 82.6,
+            "y": 4972,
+            "w": 224.8,
+            "h": 60.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": 5016.7,
+            "w": 390,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -0.1,
+            "y": 5016.7,
+            "w": 9363,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -0.067482, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 5443,
+            "w": 390,
+            "h": 612,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 24,
+            "y": 5607,
+            "w": 212,
+            "h": 258.9,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 24,
+            "y": 5898,
+            "w": 205,
+            "h": 65,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 211,
+            "y": 5467,
+            "w": 446,
+            "h": 587,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 74,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 326,
+            "y": 780,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        },
+        "1737": {
+          "scrollY": 1737,
+          ".hero-stage": {
+            "x": 0,
+            "y": -1737,
+            "w": 390,
+            "h": 1648,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -844,
+            "y": -2789.8,
+            "w": 2078,
+            "h": 1688,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, -1012.8)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": -218.8,
+            "y": -621.5,
+            "w": 827.6,
+            "h": 595.9,
+            "opacity": "1",
+            "transform": "matrix(1.05, 0, 0, 1.05, 0, 60)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 284,
+            "y": -838,
+            "w": 56,
+            "h": 47.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": -89,
+            "w": 390,
+            "h": 2532,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "0.963385",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "0.963385",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": 2443,
+            "w": 390,
+            "h": 805,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 0,
+            "y": 2513,
+            "w": 390,
+            "h": 91.3,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": 3248,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": 3248,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px 80px, 100% 0px, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 19.5,
+            "y": 3333.8,
+            "w": 351,
+            "h": 27.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 0,
+            "y": 3384.5,
+            "w": 390,
+            "h": 241.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": 4064,
+            "w": 390,
+            "h": 510,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 82.6,
+            "y": 4103,
+            "w": 224.8,
+            "h": 60.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": 4147.7,
+            "w": 390,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -0.1,
+            "y": 4147.7,
+            "w": 9363,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -0.067482, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 4574,
+            "w": 390,
+            "h": 612,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 24,
+            "y": 4738,
+            "w": 212,
+            "h": 258.9,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 24,
+            "y": 5029,
+            "w": 205,
+            "h": 65,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 211,
+            "y": 4598,
+            "w": 446,
+            "h": 587,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 74,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 326,
+            "y": 780,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        },
+        "2605": {
+          "scrollY": 2605,
+          ".hero-stage": {
+            "x": 0,
+            "y": -2605,
+            "w": 390,
+            "h": 1648,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -844,
+            "y": -3657.8,
+            "w": 2078,
+            "h": 1688,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, -1012.8)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": -218.8,
+            "y": -1489.5,
+            "w": 827.6,
+            "h": 595.9,
+            "opacity": "1",
+            "transform": "matrix(1.05, 0, 0, 1.05, 0, 60)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 284,
+            "y": -1706,
+            "w": 56,
+            "h": 47.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": -957,
+            "w": 390,
+            "h": 2532,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": 1575,
+            "w": 390,
+            "h": 805,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 0,
+            "y": 1645,
+            "w": 390,
+            "h": 91.3,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": 2380,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": 2380,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px 80px, 100% 0px, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 19.5,
+            "y": 2465.8,
+            "w": 351,
+            "h": 27.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 0,
+            "y": 2516.5,
+            "w": 390,
+            "h": 241.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": 3196,
+            "w": 390,
+            "h": 510,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 82.6,
+            "y": 3235,
+            "w": 224.8,
+            "h": 60.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": 3279.7,
+            "w": 390,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -0.1,
+            "y": 3279.7,
+            "w": 9363,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -0.067482, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 3706,
+            "w": 390,
+            "h": 612,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 24,
+            "y": 3870,
+            "w": 212,
+            "h": 258.9,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 24,
+            "y": 4161,
+            "w": 205,
+            "h": 65,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 211,
+            "y": 3730,
+            "w": 446,
+            "h": 587,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 74,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 326,
+            "y": 780,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        },
+        "3473": {
+          "scrollY": 3473,
+          ".hero-stage": {
+            "x": 0,
+            "y": -3473,
+            "w": 390,
+            "h": 1648,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -844,
+            "y": -4525.8,
+            "w": 2078,
+            "h": 1688,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, -1012.8)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": -218.8,
+            "y": -2357.5,
+            "w": 827.6,
+            "h": 595.9,
+            "opacity": "1",
+            "transform": "matrix(1.05, 0, 0, 1.05, 0, 60)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 284,
+            "y": -2574,
+            "w": 56,
+            "h": 47.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": -1825,
+            "w": 390,
+            "h": 2532,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": -137,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, -137)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": -137,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": 707,
+            "w": 390,
+            "h": 805,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 0,
+            "y": 777,
+            "w": 390,
+            "h": 91.3,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": 1512,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": 1512,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px 80px, 100% 0px, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 19.5,
+            "y": 1597.8,
+            "w": 351,
+            "h": 27.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 0,
+            "y": 1648.5,
+            "w": 390,
+            "h": 241.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": 2328,
+            "w": 390,
+            "h": 510,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 82.6,
+            "y": 2367,
+            "w": 224.8,
+            "h": 60.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": 2411.7,
+            "w": 390,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -0.1,
+            "y": 2411.7,
+            "w": 9363,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -0.067482, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 2838,
+            "w": 390,
+            "h": 612,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 24,
+            "y": 3002,
+            "w": 212,
+            "h": 258.9,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 24,
+            "y": 3293,
+            "w": 205,
+            "h": 65,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 211,
+            "y": 2862,
+            "w": 446,
+            "h": 587,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 74,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 326,
+            "y": 780,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        },
+        "4341": {
+          "scrollY": 4341,
+          ".hero-stage": {
+            "x": 0,
+            "y": -4341,
+            "w": 390,
+            "h": 1648,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -844,
+            "y": -5393.8,
+            "w": 2078,
+            "h": 1688,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, -1012.8)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": -218.8,
+            "y": -3225.5,
+            "w": 827.6,
+            "h": 595.9,
+            "opacity": "1",
+            "transform": "matrix(1.05, 0, 0, 1.05, 0, 60)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 284,
+            "y": -3442,
+            "w": 56,
+            "h": 47.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": -2693,
+            "w": 390,
+            "h": 2532,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": -844,
+            "w": 390,
+            "h": 844,
+            "opacity": "0.809223",
+            "transform": "matrix(1, 0, 0, 1, 0, -844)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": -1005,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": -161,
+            "w": 390,
+            "h": 805,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 0,
+            "y": -91,
+            "w": 390,
+            "h": 91.3,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": 644,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": 644,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px 80px, 100% 0px, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 19.5,
+            "y": 729.8,
+            "w": 351,
+            "h": 27.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 0,
+            "y": 780.5,
+            "w": 390,
+            "h": 241.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": 1460,
+            "w": 390,
+            "h": 510,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 82.6,
+            "y": 1499,
+            "w": 224.8,
+            "h": 60.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": 1543.7,
+            "w": 390,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -0.1,
+            "y": 1543.7,
+            "w": 9363,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -0.067482, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 1970,
+            "w": 390,
+            "h": 612,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 24,
+            "y": 2134,
+            "w": 212,
+            "h": 258.9,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 24,
+            "y": 2425,
+            "w": 205,
+            "h": 65,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 211,
+            "y": 1994,
+            "w": 446,
+            "h": 587,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 74,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 326,
+            "y": 780,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        },
+        "5210": {
+          "scrollY": 5210,
+          ".hero-stage": {
+            "x": 0,
+            "y": -5210,
+            "w": 390,
+            "h": 1648,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -844,
+            "y": -6262.8,
+            "w": 2078,
+            "h": 1688,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, -1012.8)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": -218.8,
+            "y": -4094.5,
+            "w": 827.6,
+            "h": 595.9,
+            "opacity": "1",
+            "transform": "matrix(1.05, 0, 0, 1.05, 0, 60)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 284,
+            "y": -4311,
+            "w": 56,
+            "h": 47.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": -3562,
+            "w": 390,
+            "h": 2532,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": -844,
+            "w": 390,
+            "h": 844,
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, -844)",
+            "clipPath": "",
+            "visibility": "hidden"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": -1874,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": -1030,
+            "w": 390,
+            "h": 805,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 0,
+            "y": -960,
+            "w": 390,
+            "h": 91.3,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": -225,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": -225,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px 80px, 100% 0px, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 19.5,
+            "y": -139.2,
+            "w": 351,
+            "h": 27.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 0,
+            "y": -88.5,
+            "w": 390,
+            "h": 241.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": 591,
+            "w": 390,
+            "h": 510,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 82.6,
+            "y": 630,
+            "w": 224.8,
+            "h": 60.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": 674.7,
+            "w": 390,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -4.2,
+            "y": 674.7,
+            "w": 9363,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -4.20748, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 1101,
+            "w": 390,
+            "h": 612,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 24,
+            "y": 1265,
+            "w": 212,
+            "h": 258.9,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 24,
+            "y": 1556,
+            "w": 205,
+            "h": 65,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 211,
+            "y": 1125,
+            "w": 446,
+            "h": 587,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 74,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 326,
+            "y": 780,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        },
+        "6078": {
+          "scrollY": 6078,
+          ".hero-stage": {
+            "x": 0,
+            "y": -6078,
+            "w": 390,
+            "h": 1648,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-window": {
+            "x": -844,
+            "y": -7130.8,
+            "w": 2078,
+            "h": 1688,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, -1012.8)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-portrait": {
+            "x": -218.8,
+            "y": -4962.5,
+            "w": 827.6,
+            "h": 595.9,
+            "opacity": "1",
+            "transform": "matrix(1.05, 0, 0, 1.05, 0, 60)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-mini-card": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-signature": {
+            "x": 284,
+            "y": -5179,
+            "w": 56,
+            "h": 47.1,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-headline h2": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-cards": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-halftone": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".hero-yardlines": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-section": {
+            "x": 0,
+            "y": -4430,
+            "w": 390,
+            "h": 2532,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-overlay": {
+            "x": 0,
+            "y": -844,
+            "w": 390,
+            "h": 844,
+            "opacity": "0",
+            "transform": "matrix(1, 0, 0, 1, 0, -844)",
+            "clipPath": "",
+            "visibility": "hidden"
+          },
+          ".quote-megadots": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "0",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".quote-sticky": {
+            "x": 0,
+            "y": -2742,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-section": {
+            "x": 0,
+            "y": -1898,
+            "w": 390,
+            "h": 805,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-word": {
+            "x": 0,
+            "y": -1828,
+            "w": 390,
+            "h": 91.3,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partners-meta": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".partner-marquee-wrap": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".fnd-wrap": {
+            "x": 0,
+            "y": -1093,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation": {
+            "x": 0,
+            "y": -1093,
+            "w": 390,
+            "h": 816,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "polygon(0px 80px, 100% 0px, 100% 100%, 0px 100%)",
+            "visibility": "visible"
+          },
+          ".foundation h2": {
+            "x": 19.5,
+            "y": -1007.2,
+            "w": 351,
+            "h": 27.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".foundation__strip": {
+            "x": 0,
+            "y": -956.5,
+            "w": 390,
+            "h": 241.8,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play": {
+            "x": 0,
+            "y": -277,
+            "w": 390,
+            "h": 510,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play h2": {
+            "x": 82.6,
+            "y": -238,
+            "w": 224.8,
+            "h": 60.4,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__rail": {
+            "x": 0,
+            "y": -193.3,
+            "w": 390,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".play__track": {
+            "x": -9.4,
+            "y": -193.3,
+            "w": 9363,
+            "h": 327.6,
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -9.37172, 0)",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-footer": {
+            "x": 0,
+            "y": 233,
+            "w": 390,
+            "h": 612,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-headline": {
+            "x": 24,
+            "y": 397,
+            "w": 212,
+            "h": 258.9,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cta": {
+            "x": 24,
+            "y": 688,
+            "w": 205,
+            "h": 65,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-cutout": {
+            "x": 211,
+            "y": 257,
+            "w": 446,
+            "h": 587,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".footer-panel": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".site-nav": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 74,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".sound-toggle": {
+            "x": 326,
+            "y": 780,
+            "w": 40,
+            "h": 40,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "",
+            "visibility": "visible"
+          },
+          ".menu": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 844,
+            "opacity": "1",
+            "transform": "",
+            "clipPath": "inset(0px 0px 100%)",
+            "visibility": "visible"
+          }
+        }
+      },
+      "menuOpen": {
+        "clipPath": "inset(0px)",
+        "ariaHidden": "false"
+      }
+    }
+  }
+}

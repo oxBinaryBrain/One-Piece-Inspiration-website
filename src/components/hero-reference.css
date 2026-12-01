@@ -1,0 +1,11 @@
+@media (min-width: 768px) {
+  .hero-cards { padding-left: calc(14.07 * var(--page-w) / 100); }
+  .moment-label { width: calc(16 * var(--vu)); }
+  .moment-card__face { transition: none; }
+  .hero-stage[data-rookie-in-flight] .moment-col:first-child .moment-card { animation-play-state: paused; }
+  .moment-label h3 { max-width: calc(12 * var(--vu)); margin-inline: auto; }
+  .moment-col:nth-child(3) .moment-label p { max-width: calc(12 * var(--vu)); margin-inline: auto; }
+  .yard-tick, .yard-col--solid { opacity: .1; }
+  .quote-card { width: calc(26 * var(--vu)) !important; }
+  .quote-card__inner { aspect-ratio: 409 / 564 !important; }
+}

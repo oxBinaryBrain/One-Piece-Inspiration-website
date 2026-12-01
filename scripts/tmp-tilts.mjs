@@ -1,0 +1,3 @@
+import {chromium} from 'playwright';const b=await chromium.launch();const p=await b.newPage({viewport:{width:1440,height:900}});
+await p.goto('https://jjettas.com/',{waitUntil:'domcontentloaded',timeout:90000});await p.waitForTimeout(24000);await p.evaluate(()=>scrollTo(0,15400));await p.waitForTimeout(2000);
+for(let i=0;i<8;i++){const v=await p.evaluate(()=>[...document.querySelectorAll('[data-mp-frame]')].slice(0,4).map(e=>({inline:e.style.transform,css:getComputedStyle(e).transform,anim:getComputedStyle(e).animationName})));console.log(JSON.stringify(v));await p.waitForTimeout(700)}await b.close();

@@ -1,0 +1,284 @@
+{
+ "fonts": [
+  {
+   "fam": "fontBody",
+   "w": "400",
+   "st": "normal",
+   "status": "loaded"
+  },
+  {
+   "fam": "fontBody",
+   "w": "800",
+   "st": "normal",
+   "status": "loaded"
+  },
+  {
+   "fam": "fontBody Fallback",
+   "w": "normal",
+   "st": "normal",
+   "status": "unloaded"
+  },
+  {
+   "fam": "fontMono",
+   "w": "500",
+   "st": "normal",
+   "status": "loaded"
+  },
+  {
+   "fam": "fontMono Fallback",
+   "w": "normal",
+   "st": "normal",
+   "status": "unloaded"
+  },
+  {
+   "fam": "fontNuMono",
+   "w": "400",
+   "st": "normal",
+   "status": "unloaded"
+  },
+  {
+   "fam": "fontNuMono Fallback",
+   "w": "normal",
+   "st": "normal",
+   "status": "unloaded"
+  },
+  {
+   "fam": "beachwood-variable",
+   "w": "200 900",
+   "st": "normal",
+   "status": "loaded"
+  }
+ ],
+ "sheet": {
+  "el": {
+   "cls": "jj-hero-window",
+   "r": [
+    -1440,
+    -1440,
+    4320,
+    2340
+   ],
+   "tf": "matrix(1, 0, 0, 1, 0, 0)",
+   "clip": "none",
+   "op": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bi": "none"
+  },
+  "content": {
+   "cls": "jj-hero-window__content",
+   "r": [
+    0,
+    0,
+    1440,
+    900
+   ],
+   "tf": "matrix(1, 0, 0, 1, 0, 0)",
+   "clip": "none",
+   "op": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bi": "none"
+  },
+  "inner": {
+   "cls": "relative flex h-full min-h-[100svh] w-full items-end overflow-hidden",
+   "r": [
+    0,
+    0,
+    1440,
+    900
+   ],
+   "tf": "none",
+   "clip": "none",
+   "op": "1",
+   "bg": "rgba(0, 0, 0, 0)",
+   "bi": "none"
+  },
+  "children": [
+   {
+    "cls": "sr-only",
+    "r": [
+     -1,
+     900,
+     1,
+     1
+    ],
+    "tf": "none",
+    "clip": "inset(50%)",
+    "op": "1",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "none"
+   },
+   {
+    "cls": "sr-only",
+    "r": [
+     -1,
+     900,
+     1,
+     1
+    ],
+    "tf": "none",
+    "clip": "inset(50%)",
+    "op": "1",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "none"
+   },
+   {
+    "cls": "",
+    "r": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "tf": "none",
+    "clip": "none",
+    "op": "0",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "none"
+   },
+   {
+    "cls": "absolute inset-0 overflow-hidden",
+    "r": [
+     0,
+     0,
+     1440,
+     900
+    ],
+    "tf": "none",
+    "clip": "none",
+    "op": "1",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "none"
+   },
+   {
+    "cls": "pointer-events-none absolute inset-0 light-overlay_light01__pSQNv z-[5]",
+    "r": [
+     0,
+     0,
+     1440,
+     900
+    ],
+    "tf": "none",
+    "clip": "none",
+    "op": "1",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "url(\"https://jjettas.com/textures/light-01.webp\")"
+   },
+   {
+    "cls": "pointer-events-none absolute inset-0 z-30",
+    "r": [
+     0,
+     0,
+     1440,
+     900
+    ],
+    "tf": "matrix(1, 0, 0, 1, 0, 0)",
+    "clip": "none",
+    "op": "1",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "none"
+   },
+   {
+    "cls": "pointer-events-none fixed inset-x-0 top-0 z-50 flex items-center justify-center px-6 py-7 md:px-12 m",
+    "r": [
+     0,
+     0,
+     1440,
+     92
+    ],
+    "tf": "matrix(1, 0, 0, 1, 0, 0)",
+    "clip": "none",
+    "op": "1",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "none"
+   },
+   {
+    "cls": "contents",
+    "r": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "tf": "none",
+    "clip": "none",
+    "op": "1",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "none"
+   },
+   {
+    "cls": "absolute z-[31] block",
+    "r": [
+     518.4,
+     261,
+     403.2,
+     171
+    ],
+    "tf": "none",
+    "clip": "none",
+    "op": "1",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bi": "none"
+   }
+  ]
+ },
+ "root": {
+  "vars": {
+   "--vu": "min(calc(min(100vw,1728px) / 100),calc(1.8 * max(1vh, 700px / 100)))",
+   "--pu": "min(1vw,calc(.5 * max(1lvh, 640px / 100)))",
+   "--wipe": "0",
+   "--wipe-angle": "",
+   "--pebble-screen-opacity": "0",
+   "--pebble-multiply-opacity": "1",
+   "--marquee-opacity": "0",
+   "--sig-n": "",
+   "--hero-u": "",
+   "--hero-m": "",
+   "--color-ink": "#0b0a0f",
+   "--color-bone": "#f4efe6",
+   "--color-sand": "#d3c8ba",
+   "--color-ink-deep": "#171220",
+   "--hero-pu": ""
+  },
+  "htmlClass": "__variable_cf619f __variable_b92fdb __variable_f728a0 theme-no-transition lenis",
+  "bodyFont": "fontBody, \"fontBody Fallback\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", system-ui, sans-serif",
+  "bodySize": "15.12px",
+  "bgLayers": [
+   {
+    "cls": "bg-layers__base",
+    "r": [
+     0,
+     0,
+     1440,
+     900
+    ]
+   },
+   {
+    "cls": "bg-layers__texture bg-layers__texture--multiply",
+    "r": [
+     0,
+     0,
+     1440,
+     900
+    ]
+   },
+   {
+    "cls": "bg-layers__texture bg-layers__texture--screen",
+    "r": [
+     0,
+     0,
+     1440,
+     900
+    ]
+   },
+   {
+    "cls": "bg-layers__texture bg-layers__texture--footer",
+    "r": [
+     0,
+     0,
+     1440,
+     900
+    ]
+   }
+  ]
+ }
+}

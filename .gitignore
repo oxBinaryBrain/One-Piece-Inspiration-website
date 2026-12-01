@@ -1,0 +1,14 @@
+/node_modules/
+/.next/
+/.next-compare/
+/out/
+/coverage/
+/docs/design-references/
+next-env.d.ts
+*.tsbuildinfo
+*.log
+.env*
+!.env.example
+.DS_Store
+Thumbs.db
+.vercel/

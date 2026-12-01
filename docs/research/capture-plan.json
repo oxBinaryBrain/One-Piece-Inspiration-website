@@ -1,0 +1,580 @@
+{
+ "desktop": {
+  "vp": {
+   "name": "desktop",
+   "width": 1440,
+   "height": 900
+  },
+  "hs": {
+   "orig": 17158,
+   "clone": 56196
+  },
+  "positions": [
+   0,
+   707,
+   1414,
+   2121,
+   2827,
+   3534,
+   4241,
+   4948,
+   5655,
+   6362,
+   7069,
+   7776,
+   8482,
+   9189,
+   9896,
+   10603,
+   11310,
+   12017,
+   12724,
+   13431,
+   14137,
+   14844,
+   15551,
+   16258
+  ],
+  "data": {
+   "orig": {
+    "shots": [
+     {
+      "target": 0,
+      "y": "0",
+      "file": "cap-desktop-0.png"
+     },
+     {
+      "target": 707,
+      "y": "703",
+      "file": "cap-desktop-703.png"
+     },
+     {
+      "target": 1414,
+      "y": "1410",
+      "file": "cap-desktop-1410.png"
+     },
+     {
+      "target": 2121,
+      "y": "2117",
+      "file": "cap-desktop-2117.png"
+     },
+     {
+      "target": 2827,
+      "y": "2823",
+      "file": "cap-desktop-2823.png"
+     },
+     {
+      "target": 3534,
+      "y": "3535",
+      "file": "cap-desktop-3535.png"
+     },
+     {
+      "target": 4241,
+      "y": "4237",
+      "file": "cap-desktop-4237.png"
+     },
+     {
+      "target": 4948,
+      "y": "4950",
+      "file": "cap-desktop-4950.png"
+     },
+     {
+      "target": 5655,
+      "y": "5656",
+      "file": "cap-desktop-5656.png"
+     },
+     {
+      "target": 6362,
+      "y": "6356",
+      "file": "cap-desktop-6356.png"
+     },
+     {
+      "target": 7069,
+      "y": "7065",
+      "file": "cap-desktop-7065.png"
+     },
+     {
+      "target": 7776,
+      "y": "7772",
+      "file": "cap-desktop-7772.png"
+     },
+     {
+      "target": 8482,
+      "y": "8484",
+      "file": "cap-desktop-8484.png"
+     },
+     {
+      "target": 9189,
+      "y": "9191",
+      "file": "cap-desktop-9191.png"
+     },
+     {
+      "target": 9896,
+      "y": "9889",
+      "file": "cap-desktop-9889.png"
+     },
+     {
+      "target": 10603,
+      "y": "10608",
+      "file": "cap-desktop-10608.png"
+     },
+     {
+      "target": 11310,
+      "y": "11314",
+      "file": "cap-desktop-11314.png"
+     },
+     {
+      "target": 12017,
+      "y": "12022",
+      "file": "cap-desktop-12022.png"
+     },
+     {
+      "target": 12724,
+      "y": "12730",
+      "file": "cap-desktop-12730.png"
+     },
+     {
+      "target": 13431,
+      "y": "13438",
+      "file": "cap-desktop-13438.png"
+     },
+     {
+      "target": 14137,
+      "y": "14143",
+      "file": "cap-desktop-14143.png"
+     },
+     {
+      "target": 14844,
+      "y": "14841",
+      "file": "cap-desktop-14841.png"
+     },
+     {
+      "target": 15551,
+      "y": "15547",
+      "file": "cap-desktop-15547.png"
+     },
+     {
+      "target": 16258,
+      "y": "16255",
+      "file": "cap-desktop-16255.png"
+     }
+    ],
+    "errs": []
+   },
+   "clone": {
+    "shots": [
+     {
+      "target": 0,
+      "y": "0",
+      "file": "cap-desktop-0.png"
+     },
+     {
+      "target": 707,
+      "y": "707",
+      "file": "cap-desktop-707.png"
+     },
+     {
+      "target": 1414,
+      "y": "1414",
+      "file": "cap-desktop-1414.png"
+     },
+     {
+      "target": 2121,
+      "y": "2121",
+      "file": "cap-desktop-2121.png"
+     },
+     {
+      "target": 2827,
+      "y": "2827",
+      "file": "cap-desktop-2827.png"
+     },
+     {
+      "target": 3534,
+      "y": "3534",
+      "file": "cap-desktop-3534.png"
+     },
+     {
+      "target": 4241,
+      "y": "4241",
+      "file": "cap-desktop-4241.png"
+     },
+     {
+      "target": 4948,
+      "y": "4948",
+      "file": "cap-desktop-4948.png"
+     },
+     {
+      "target": 5655,
+      "y": "5655",
+      "file": "cap-desktop-5655.png"
+     },
+     {
+      "target": 6362,
+      "y": "6362",
+      "file": "cap-desktop-6362.png"
+     },
+     {
+      "target": 7069,
+      "y": "7069",
+      "file": "cap-desktop-7069.png"
+     },
+     {
+      "target": 7776,
+      "y": "7776",
+      "file": "cap-desktop-7776.png"
+     },
+     {
+      "target": 8482,
+      "y": "8482",
+      "file": "cap-desktop-8482.png"
+     },
+     {
+      "target": 9189,
+      "y": "9189",
+      "file": "cap-desktop-9189.png"
+     },
+     {
+      "target": 9896,
+      "y": "9896",
+      "file": "cap-desktop-9896.png"
+     },
+     {
+      "target": 10603,
+      "y": "10603",
+      "file": "cap-desktop-10603.png"
+     },
+     {
+      "target": 11310,
+      "y": "11310",
+      "file": "cap-desktop-11310.png"
+     },
+     {
+      "target": 12017,
+      "y": "12017",
+      "file": "cap-desktop-12017.png"
+     },
+     {
+      "target": 12724,
+      "y": "12724",
+      "file": "cap-desktop-12724.png"
+     },
+     {
+      "target": 13431,
+      "y": "13431",
+      "file": "cap-desktop-13431.png"
+     },
+     {
+      "target": 14137,
+      "y": "14137",
+      "file": "cap-desktop-14137.png"
+     },
+     {
+      "target": 14844,
+      "y": "14844",
+      "file": "cap-desktop-14844.png"
+     },
+     {
+      "target": 15551,
+      "y": "15551",
+      "file": "cap-desktop-15551.png"
+     },
+     {
+      "target": 16258,
+      "y": "16258",
+      "file": "cap-desktop-16258.png"
+     }
+    ],
+    "errs": []
+   }
+  }
+ },
+ "mobile": {
+  "vp": {
+   "name": "mobile",
+   "width": 390,
+   "height": 844
+  },
+  "hs": {
+   "orig": 6922,
+   "clone": 36183
+  },
+  "positions": [
+   0,
+   264,
+   529,
+   793,
+   1057,
+   1321,
+   1586,
+   1850,
+   2114,
+   2378,
+   2643,
+   2907,
+   3171,
+   3435,
+   3700,
+   3964,
+   4228,
+   4492,
+   4757,
+   5021,
+   5285,
+   5549,
+   5814,
+   6078
+  ],
+  "data": {
+   "orig": {
+    "shots": [
+     {
+      "target": 0,
+      "y": "0",
+      "file": "cap-mobile-0.png"
+     },
+     {
+      "target": 264,
+      "y": "264",
+      "file": "cap-mobile-264.png"
+     },
+     {
+      "target": 529,
+      "y": "529",
+      "file": "cap-mobile-529.png"
+     },
+     {
+      "target": 793,
+      "y": "793",
+      "file": "cap-mobile-793.png"
+     },
+     {
+      "target": 1057,
+      "y": "1057",
+      "file": "cap-mobile-1057.png"
+     },
+     {
+      "target": 1321,
+      "y": "1321",
+      "file": "cap-mobile-1321.png"
+     },
+     {
+      "target": 1586,
+      "y": "1586",
+      "file": "cap-mobile-1586.png"
+     },
+     {
+      "target": 1850,
+      "y": "1850",
+      "file": "cap-mobile-1850.png"
+     },
+     {
+      "target": 2114,
+      "y": "2114",
+      "file": "cap-mobile-2114.png"
+     },
+     {
+      "target": 2378,
+      "y": "2378",
+      "file": "cap-mobile-2378.png"
+     },
+     {
+      "target": 2643,
+      "y": "2643",
+      "file": "cap-mobile-2643.png"
+     },
+     {
+      "target": 2907,
+      "y": "2907",
+      "file": "cap-mobile-2907.png"
+     },
+     {
+      "target": 3171,
+      "y": "3171",
+      "file": "cap-mobile-3171.png"
+     },
+     {
+      "target": 3435,
+      "y": "3435",
+      "file": "cap-mobile-3435.png"
+     },
+     {
+      "target": 3700,
+      "y": "3700",
+      "file": "cap-mobile-3700.png"
+     },
+     {
+      "target": 3964,
+      "y": "3964",
+      "file": "cap-mobile-3964.png"
+     },
+     {
+      "target": 4228,
+      "y": "4228",
+      "file": "cap-mobile-4228.png"
+     },
+     {
+      "target": 4492,
+      "y": "4492",
+      "file": "cap-mobile-4492.png"
+     },
+     {
+      "target": 4757,
+      "y": "4757",
+      "file": "cap-mobile-4757.png"
+     },
+     {
+      "target": 5021,
+      "y": "5021",
+      "file": "cap-mobile-5021.png"
+     },
+     {
+      "target": 5285,
+      "y": "5285",
+      "file": "cap-mobile-5285.png"
+     },
+     {
+      "target": 5549,
+      "y": "5549",
+      "file": "cap-mobile-5549.png"
+     },
+     {
+      "target": 5814,
+      "y": "5814",
+      "file": "cap-mobile-5814.png"
+     },
+     {
+      "target": 6078,
+      "y": "6078",
+      "file": "cap-mobile-6078.png"
+     }
+    ],
+    "errs": []
+   },
+   "clone": {
+    "shots": [
+     {
+      "target": 0,
+      "y": "0",
+      "file": "cap-mobile-0.png"
+     },
+     {
+      "target": 264,
+      "y": "264",
+      "file": "cap-mobile-264.png"
+     },
+     {
+      "target": 529,
+      "y": "529",
+      "file": "cap-mobile-529.png"
+     },
+     {
+      "target": 793,
+      "y": "793",
+      "file": "cap-mobile-793.png"
+     },
+     {
+      "target": 1057,
+      "y": "1057",
+      "file": "cap-mobile-1057.png"
+     },
+     {
+      "target": 1321,
+      "y": "1321",
+      "file": "cap-mobile-1321.png"
+     },
+     {
+      "target": 1586,
+      "y": "1586",
+      "file": "cap-mobile-1586.png"
+     },
+     {
+      "target": 1850,
+      "y": "1850",
+      "file": "cap-mobile-1850.png"
+     },
+     {
+      "target": 2114,
+      "y": "2114",
+      "file": "cap-mobile-2114.png"
+     },
+     {
+      "target": 2378,
+      "y": "2378",
+      "file": "cap-mobile-2378.png"
+     },
+     {
+      "target": 2643,
+      "y": "2643",
+      "file": "cap-mobile-2643.png"
+     },
+     {
+      "target": 2907,
+      "y": "2907",
+      "file": "cap-mobile-2907.png"
+     },
+     {
+      "target": 3171,
+      "y": "3171",
+      "file": "cap-mobile-3171.png"
+     },
+     {
+      "target": 3435,
+      "y": "3435",
+      "file": "cap-mobile-3435.png"
+     },
+     {
+      "target": 3700,
+      "y": "3700",
+      "file": "cap-mobile-3700.png"
+     },
+     {
+      "target": 3964,
+      "y": "3964",
+      "file": "cap-mobile-3964.png"
+     },
+     {
+      "target": 4228,
+      "y": "4228",
+      "file": "cap-mobile-4228.png"
+     },
+     {
+      "target": 4492,
+      "y": "4492",
+      "file": "cap-mobile-4492.png"
+     },
+     {
+      "target": 4757,
+      "y": "4757",
+      "file": "cap-mobile-4757.png"
+     },
+     {
+      "target": 5021,
+      "y": "5021",
+      "file": "cap-mobile-5021.png"
+     },
+     {
+      "target": 5285,
+      "y": "5285",
+      "file": "cap-mobile-5285.png"
+     },
+     {
+      "target": 5549,
+      "y": "5549",
+      "file": "cap-mobile-5549.png"
+     },
+     {
+      "target": 5814,
+      "y": "5814",
+      "file": "cap-mobile-5814.png"
+     },
+     {
+      "target": 6078,
+      "y": "6078",
+      "file": "cap-mobile-6078.png"
+     }
+    ],
+    "errs": []
+   }
+  }
+ }
+}
