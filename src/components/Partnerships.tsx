@@ -86,8 +86,8 @@ export function Partnerships() {
           >
             {showArtwork && (i === 1 ? (
               <div className="partners-scene__pair">
-                <img {...partnerAnimeArt.sanji} draggable={false} />
-                <img {...partnerAnimeArt.shanks} draggable={false} />
+                <img {...partnerAnimeArt.sanji} draggable={false} decoding="async" />
+                <img {...partnerAnimeArt.shanks} draggable={false} decoding="async" />
               </div>
             ) : (
               <img
@@ -95,6 +95,7 @@ export function Partnerships() {
                 src={SCENE_ART[i]?.src}
                 alt={SCENE_ART[i]?.alt ?? item.name}
                 draggable={false}
+                decoding="async"
               />
             ))}
           </div>

@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { moments, siteName, type Moment } from '@/lib/content';
+import { heroWordmark, moments, momentsTitle, type Moment } from '@/lib/content';
 import { useScrollFrame, clamp, mix, smoothstep } from '@/hooks/useScrollFrame';
 import { stopScroll } from '@/hooks/useLenis';
 import { HalftoneNumber } from './HalftoneNumber';
@@ -66,6 +66,28 @@ export function HeroStage() {
   const closeRef = useRef<HTMLButtonElement>(null);
   const [mobileMoment, setMobileMoment] = useState(0);
   const mobileRailRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const wrap = headlineRef.current;
+    if (!wrap) return;
+    const heading = wrap.querySelector<HTMLHeadingElement>('h2');
+    if (!heading) return;
+
+    const measure = () => {
+      heading.style.setProperty('--headline-fit', '1');
+      const range = document.createRange();
+      range.selectNodeContents(heading);
+      const natural = range.getBoundingClientRect().width;
+      const available = window.innerWidth - 2 * Math.max(16, window.innerWidth * 0.03);
+      const fit = natural > 0 ? Math.min(1, available / natural) : 1;
+      heading.style.setProperty('--headline-fit', fit.toFixed(5));
+    };
+
+    measure();
+    void document.fonts?.ready.then(measure);
+    window.addEventListener('resize', measure);
+    return () => window.removeEventListener('resize', measure);
+  }, []);
 
   useScrollFrame(({ vh }) => {
     const stage = stageRef.current;
@@ -233,7 +255,7 @@ export function HeroStage() {
                 </div>
               </div>
 
-              <h1 id="hero-title" className="hero-brand-wordmark" tabIndex={-1}>{siteName}</h1>
+              <h1 id="hero-title" className="hero-brand-wordmark" tabIndex={-1}>{heroWordmark}</h1>
 
               <div className="hero-portrait-wrap">
                 <div className="hero-portrait-frame">
@@ -249,8 +271,8 @@ export function HeroStage() {
                     className="hero-lens-reflection"
                     ref={reflectionRef}
                     aria-hidden="true"
-                    width={560}
-                    height={204}
+                    width={2560}
+                    height={1440}
                     preload="none"
                     loop
                     muted
@@ -273,7 +295,7 @@ export function HeroStage() {
         <div className="hero-moments">
           <div className="hero-backdrop">
             <div className="hero-headline" ref={headlineRef}>
-              <h2 className="display">Signature Moments</h2>
+              <h2 className="display">{momentsTitle}</h2>
             </div>
             <div className="hero-grass" aria-hidden="true" />
             <div className="hero-light" aria-hidden="true" />
@@ -350,8 +372,8 @@ export function HeroStage() {
         </button>
       </div>
 
-      <section className="mobile-moments" aria-label="Signature Moments">
-        <h2 className="display">Signature Moments</h2>
+      <section className="mobile-moments" aria-label={momentsTitle}>
+        <h2 className="display">{momentsTitle}</h2>
         <div
           className="mobile-moments__rail"
           ref={mobileRailRef}
@@ -379,7 +401,7 @@ export function HeroStage() {
             </button>
           ))}
         </div>
-        <div className="mobile-moments__dots" role="group" aria-label="Signature Moments navigation">
+        <div className="mobile-moments__dots" role="group" aria-label={`${momentsTitle} navigation`}>
           {moments.map((moment, i) => (
             <button
               key={moment.id}
@@ -416,7 +438,7 @@ export function HeroStage() {
                 <path d="M2 2l10 10M12 2 2 12" />
               </svg>
             </button>
-            <video src={activeMoment.video} autoPlay loop playsInline controls width={1280} height={720} />
+            <video src={activeMoment.video} autoPlay loop playsInline controls width={2560} height={1440} />
           </div>
         </dialog>
       )}

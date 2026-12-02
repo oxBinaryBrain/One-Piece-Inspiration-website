@@ -1,5 +1,27 @@
 export const siteName = 'ONE PIECE';
-export const placeholderCopy = 'Lorem Ispum';
+export const heroWordmark = 'Monkey D. Luffy';
+export const siteDescription =
+  'An unofficial One Piece tribute to Monkey D. Luffy and the Straw Hat Pirates: their crew, their fights, and the scenes worth replaying.';
+export const momentsTitle = 'Moments We Replay';
+export const quote = {
+  lines: ["I'M GONNA BE", 'KING OF THE PIRATES'],
+  text: "I'm gonna be King of the Pirates!",
+  context: 'The dream Luffy declares in Foosha Village, carried all the way to the Grand Line.',
+};
+export const footerNote = 'Unofficial fan tribute';
+export const notFoundCopy = 'Nothing here but open sea. Head back to the Grand Line.';
+export const sectionDescriptions: Record<string, string> = {
+  'on-field': 'Gear Five, Nothing Happened, Ifrit Jambe — five scenes from the Grand Line that still land.',
+  'off-field': "Captains, swordsmen, navigators, and the rest of the Grand Line's strangest company.",
+  foundation: 'Five Straw Hats at the center of it all: Luffy, Zoro, Nami, Sanji, and Robin.',
+  partnerships: 'Rivals, allies, and legends the Straw Hats meet on the way to the One Piece.',
+  journal: 'Notes from the voyage, logged as the crew crosses the Grand Line.',
+  inquiries: 'Questions, corrections, or a moment we missed? Send word to the crew.',
+  privacy:
+    'One Piece and its characters belong to Eiichiro Oda, Shueisha, and Toei Animation. This is an unofficial fan tribute.',
+  terms:
+    'One Piece and its characters belong to Eiichiro Oda, Shueisha, and Toei Animation. This fan tribute is not affiliated with or endorsed by the rights holders.',
+};
 
 export type Moment = {
   id: string;
@@ -172,7 +194,7 @@ export const gallery: GalleryItem[] = [
 ];
 
 export const sectionTitles = {
-  'on-field': 'Signature Moments',
+  'on-field': momentsTitle,
   'off-field': 'The Cast',
   foundation: 'Straw Hat Crew',
   partnerships: 'Grand Line',

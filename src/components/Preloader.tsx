@@ -115,7 +115,7 @@ export function Preloader() {
 
   return (
     <div className="loader" data-playing={playing} data-done={done} data-lenis-prevent>
-      <video ref={videoRef} className="loader__video" preload="none" muted playsInline width={960} height={540} aria-hidden="true" />
+      <video ref={videoRef} className="loader__video" preload="none" muted playsInline width={2560} height={1440} aria-hidden="true" />
       <div className="loader__panel">
         <div className="loader__brand brand-lockup brand-lockup--compact">
           <BrandLockup />

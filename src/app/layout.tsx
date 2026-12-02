@@ -1,23 +1,23 @@
 import type { Metadata, Viewport } from 'next';
-import { placeholderCopy, siteName } from '@/lib/content';
+import { siteDescription, siteName } from '@/lib/content';
 import './globals.css';
 
 export const metadata: Metadata = {
   title: siteName,
-  description: placeholderCopy,
+  description: siteDescription,
   icons: {
     icon: '/svg/straw-hat-skull.svg',
     apple: '/seo/straw-hat-apple.png',
   },
   openGraph: {
     title: siteName,
-    description: placeholderCopy,
+    description: siteDescription,
     type: 'website',
   },
   twitter: {
     card: 'summary',
     title: siteName,
-    description: placeholderCopy,
+    description: siteDescription,
   },
 };
 

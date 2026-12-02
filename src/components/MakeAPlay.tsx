@@ -141,9 +141,7 @@ export function MakeAPlay() {
 
   return (
     <section className="play" data-theme="tone-light">
-      <h2 className="display" aria-label={sectionTitles['off-field']}>
-        {sectionTitles['off-field'].split(' ').map((word) => <span key={word}>{word}</span>)}
-      </h2>
+      <h2 className="display">{sectionTitles['off-field']}</h2>
 
       <div className="play__rail" ref={railRef} data-dragging="false">
         <div className="play__track" ref={trackRef}>
@@ -163,7 +161,7 @@ export function MakeAPlay() {
                         }}
                       >
                         <div className="play-card__media">
-                          <img src={item.image} alt="" draggable={false} loading="lazy" style={{ objectPosition: item.imagePosition }} />
+                          <img src={item.image} alt="" draggable={false} loading="lazy" decoding="async" style={{ objectPosition: item.imagePosition }} />
                           <div className="play-card__cap">
                             <p>{item.caption}</p>
                             <ArrowUpRight width={18} height={18} />

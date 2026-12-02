@@ -1,10 +1,8 @@
 'use client';
 
-import { useRef } from 'react';
+import { useEffect, useRef } from 'react';
 import { useScrollFrame, clamp, smoothstep } from '@/hooks/useScrollFrame';
-import { placeholderCopy } from '@/lib/content';
-
-const LINES = placeholderCopy.split(' ');
+import { quote } from '@/lib/content';
 
 /* cards rest at source rects (504,184,409) (539,190,392) (520,189,392); flight windows measured at 1440x900 */
 /* Source rest points at 1440x900: card1 lands ~6900, card2 ~7350, card3 ~7800;
@@ -29,6 +27,40 @@ export function QuoteSection() {
   const dotsRef = useRef<HTMLDivElement>(null);
   const megaRef = useRef<HTMLDivElement>(null);
   const bodyRef = useRef<HTMLParagraphElement>(null);
+  const fitRef = useRef({ line: 0, mega: 0 });
+
+  useEffect(() => {
+    const measure = () => {
+      const section = sectionRef.current;
+      if (!section) return;
+
+      let line = 0;
+      section.querySelectorAll<HTMLElement>('.quote-line').forEach((el) => {
+        line = Math.max(line, el.offsetWidth);
+      });
+
+      let mega = 0;
+      megaRef.current?.querySelectorAll<HTMLElement>('span').forEach((el) => {
+        mega = Math.max(mega, el.offsetWidth);
+      });
+
+      fitRef.current = { line, mega };
+
+      const vw = window.innerWidth;
+      const available = vw - 2 * Math.max(16, vw * 0.03);
+      if (megaRef.current) {
+        megaRef.current.style.setProperty(
+          '--mega-fit',
+          String(mega > 0 ? Math.min(1, available / mega) : 1),
+        );
+      }
+    };
+
+    measure();
+    document.fonts?.ready.then(measure);
+    window.addEventListener('resize', measure);
+    return () => window.removeEventListener('resize', measure);
+  }, []);
 
   useScrollFrame(({ vh, scrollY }) => {
     const section = sectionRef.current;
@@ -96,8 +128,11 @@ export function QuoteSection() {
     const fall = smoothstep(0, 1, clamp((rect.top - 1050) / 280));
     const zoom = rise * fall;
     if (dotsRef.current) {
+      const available = window.innerWidth - 2 * Math.max(16, window.innerWidth * 0.03);
+      const fit = fitRef.current.line > 0 ? Math.min(1, available / fitRef.current.line) : 1;
+      const scale = Math.min(1 + 0.665 * zoom, fit);
       dotsRef.current.style.transform =
-        `translateY(${(48 * (1 - rise)).toFixed(1)}px) scale(${(1 + 0.665 * zoom).toFixed(5)})`;
+        `translateY(${(48 * (1 - rise)).toFixed(1)}px) scale(${scale.toFixed(5)})`;
     }
     if (bodyRef.current) {
       bodyRef.current.style.opacity = String(narrow ? 0.85 * clamp((scrollY - absTop + 200) / 450) : 0.85);
@@ -149,8 +184,8 @@ export function QuoteSection() {
         <div className="quote-overlay__wrap">
           <img src="/svg/quotes.svg" className="quote-mark" alt="" aria-hidden="true" />
           <div className="quote-heading-stack" ref={dotsRef}>
-          <h2 className="display quote-heading" aria-label={placeholderCopy}>
-            {LINES.map((line, i) => (
+          <h2 className="display quote-heading" aria-label={quote.text}>
+            {quote.lines.map((line, i) => (
               <span className="quote-line" key={line}>
                 <span className="quote-line__dots" aria-hidden="true">
                   {line}
@@ -167,7 +202,7 @@ export function QuoteSection() {
             ))}
           </h2>
           </div>
-          <p className="quote-body" ref={bodyRef}>{placeholderCopy}</p>
+          <p className="quote-body" ref={bodyRef}>{quote.context}</p>
         </div>
       </div>
 
@@ -175,7 +210,7 @@ export function QuoteSection() {
 
       {/* giant halftone type that leads the solid reveal (source: ~313px dotted lines) */}
       <div className="quote-megadots" ref={megaRef} aria-hidden="true">
-        {LINES.map((line) => (
+        {quote.lines.map((line) => (
           <span key={line}>{line}</span>
         ))}
       </div>
@@ -192,7 +227,7 @@ export function QuoteSection() {
               }}
             >
               <div className="quote-card__inner" style={{ aspectRatio: CARD_REST[i].ar }}>
-                <img src={src} alt={alt} draggable={false} loading="lazy" />
+                <img src={src} alt={alt} draggable={false} loading="lazy" decoding="async" />
               </div>
               <span className="quote-card__grain" aria-hidden="true" />
             </div>

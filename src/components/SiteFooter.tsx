@@ -1,13 +1,12 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
-import { navLinks, placeholderCopy, sectionTitles, siteName } from '@/lib/content';
+import { footerNote, heroWordmark, navLinks, sectionTitles, siteName } from '@/lib/content';
 import { Pill } from './Pill';
 import { BrandLockup } from './BrandLockup';
 import { Roll } from './Roll';
-import { SocialLinks } from './SocialLinks';
 
-const FOOTER_HEADLINE = 'Set Sail';
+const FOOTER_HEADLINE = '"The One Piece is Real"';
 
 export function SiteFooter() {
   const footRef = useRef<HTMLElement>(null);
@@ -45,7 +44,7 @@ export function SiteFooter() {
     <div className="footer-page-fade" aria-hidden="true" />
     <footer className="site-footer is-inview" data-theme="tone-dark" ref={footRef}>
       <div className="footer-cutout" aria-hidden="true">
-        <img src="/one-piece/footer/killer-footer.webp" alt="" loading="lazy" draggable={false} />
+        <img src="/one-piece/footer/killer-footer.webp" alt="" width={1216} height={1600} loading="lazy" decoding="async" draggable={false} />
       </div>
 
       <aside className="footer-panel">
@@ -76,17 +75,14 @@ export function SiteFooter() {
           <a href="/journal" className="footer-brand brand-lockup" aria-label={sectionTitles.journal}>
             <BrandLockup />
           </a>
-          <SocialLinks className="footer-socials" />
         </div>
       </aside>
 
       <div className="footer-main">
         <h2 className="display footer-headline" aria-label={FOOTER_HEADLINE}>
-          {FOOTER_HEADLINE.split(' ').map((word, index) => (
-            <span className="reveal-line" key={word}>
-              <span style={{ transitionDelay: `${index * 0.08}s` }}><Roll>{word}</Roll></span>
-            </span>
-          ))}
+          <span className="reveal-line">
+            <span><Roll>{FOOTER_HEADLINE}</Roll></span>
+          </span>
         </h2>
         <div className="footer-cta">
           <Pill href="/on-field" tone="yellow" size="lg">
@@ -97,15 +93,15 @@ export function SiteFooter() {
 
       <div className="footer-legal">
         <div className="footer-legal__left">
-          <span>© {new Date().getFullYear()} {placeholderCopy}</span>
-          <span>{placeholderCopy}</span>
+          <span>© {new Date().getFullYear()} {siteName}</span>
+          <span>{footerNote}</span>
         </div>
         <div className="footer-legal__center">
           <a href="/privacy">Privacy</a>
           <a href="/terms">Terms</a>
         </div>
         <div className="footer-legal__right">
-          <span>{placeholderCopy}</span>
+          <span>{heroWordmark}</span>
         </div>
       </div>
 

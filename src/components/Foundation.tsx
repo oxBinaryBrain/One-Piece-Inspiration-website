@@ -109,6 +109,7 @@ export function Foundation() {
                   style={{ objectPosition: tile.imagePosition }}
                   draggable={false}
                   loading="lazy"
+                  decoding="async"
                 />
               </div>
             </a>

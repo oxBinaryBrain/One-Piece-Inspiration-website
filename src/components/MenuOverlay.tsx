@@ -1,10 +1,9 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
-import { navLinks, placeholderCopy, siteName } from '@/lib/content';
+import { footerNote, navLinks, siteName } from '@/lib/content';
 import { LogoMark } from './icons';
 import { stopScroll } from '@/hooks/useLenis';
-import { SocialLinks } from './SocialLinks';
 
 export function MenuOverlay({ open, onClose }: { open: boolean; onClose: () => void }) {
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -82,21 +81,19 @@ export function MenuOverlay({ open, onClose }: { open: boolean; onClose: () => v
             ))}
           </div>
         </nav>
-
-        <SocialLinks className="menu__socials" />
       </div>
 
       <div className="menu__credits">
         <div className="menu__credits-left">
-          <span>© {placeholderCopy}</span>
-          <span>{placeholderCopy}</span>
+          <span>© {new Date().getFullYear()} {siteName}</span>
+          <span>{footerNote}</span>
         </div>
         <div className="menu__credits-center">
           <a href="/privacy" onClick={onClose}>Privacy</a>
           <a href="/terms" onClick={onClose}>Terms</a>
         </div>
         <div className="menu__credits-right">
-          <span>{placeholderCopy}</span>
+          <span>Grand Line</span>
         </div>
       </div>
     </dialog>

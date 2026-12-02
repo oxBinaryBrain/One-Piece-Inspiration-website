@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { foundationTiles, gallery, moments, partnerAnimeArt, placeholderCopy, sectionTitles } from '@/lib/content';
+import { foundationTiles, gallery, moments, partnerAnimeArt, sectionDescriptions, sectionTitles } from '@/lib/content';
 
 type Photo = { image: string; label: string };
 type SectionPage = { title: string; photos?: Photo[] };
@@ -41,11 +41,11 @@ export default async function Section({ params }: { params: Promise<{ section: s
       <div className="mx-auto max-w-6xl">
         <a href="/" className="underline">Back home</a>
         <h1 className="display mt-10 text-5xl sm:text-7xl">{page.title}</h1>
-        <p className="mt-4">{placeholderCopy}</p>
+        <p className="mt-4">{sectionDescriptions[section]}</p>
 
         {section === 'inquiries' && (
           <p className="mt-6">
-            Placeholder email <a href="mailto:contact@example.com" className="underline">contact@example.com</a>
+            Transponder Snail <a href="mailto:contact@example.com" className="underline">contact@example.com</a>
           </p>
         )}
 
