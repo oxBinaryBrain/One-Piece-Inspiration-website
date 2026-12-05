@@ -21,11 +21,12 @@ export function Preloader() {
     const site = document.getElementById('site-content');
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
+    const forceIntro = new URLSearchParams(window.location.search).get('intro') === '1';
     if (eligible.current === null) {
-      eligible.current = !reducedMotion.matches;
+      eligible.current = forceIntro || !reducedMotion.matches;
       if (eligible.current) {
         try {
-          eligible.current = sessionStorage.getItem(INTRO_KEY) !== '1';
+          eligible.current = forceIntro || sessionStorage.getItem(INTRO_KEY) !== '1';
           if (eligible.current) sessionStorage.setItem(INTRO_KEY, '1');
         } catch {
           // The intro remains skippable when browser storage is unavailable.
@@ -72,7 +73,8 @@ export function Preloader() {
       if (finished) return;
       setPlaying(true);
       clearTimeout(timer);
-      timer = window.setTimeout(cancel, 7500);
+      const limit = Number.isFinite(video.duration) ? video.duration * 1000 + 2000 : 7500;
+      timer = window.setTimeout(cancel, limit);
     };
     const onProgress = () => {
       if (video.duration > 0 && Number.isFinite(video.duration)) {
@@ -115,7 +117,7 @@ export function Preloader() {
 
   return (
     <div className="loader" data-playing={playing} data-done={done} data-lenis-prevent>
-      <video ref={videoRef} className="loader__video" preload="none" muted playsInline width={2560} height={1440} aria-hidden="true" />
+      <video ref={videoRef} className="loader__video" preload="none" muted playsInline width={3840} height={2160} aria-hidden="true" />
       <div className="loader__panel">
         <div className="loader__brand brand-lockup brand-lockup--compact">
           <BrandLockup />
