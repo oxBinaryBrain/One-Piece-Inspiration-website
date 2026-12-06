@@ -12,10 +12,10 @@ const CARD_REST = [
   { x: 27, y: 11, rot: 6, w: 392, ar: '367 / 495', start: 300, dur: 300 },
   { x: 9, y: 12.5, rot: -4, w: 392, ar: '367 / 495', start: 600, dur: 450 },
 ];
-const PHOTOS = [
-  { src: '/one-piece/shanks.jpg', alt: 'Shanks' },
-  { src: '/one-piece/zoro.jpg', alt: 'Roronoa Zoro' },
+const PHOTOS: Array<{ src: string; alt: string; position?: string }> = [
   { src: '/one-piece/luffy.jpg', alt: 'Monkey D. Luffy' },
+  { src: '/one-piece/zoro.jpg', alt: 'Roronoa Zoro' },
+  { src: '/one-piece/sanji-quote.webp', alt: 'Sanji' },
 ];
 
 export function QuoteSection() {
@@ -217,7 +217,7 @@ export function QuoteSection() {
 
       <div className="quote-sticky">
         <div className="quote-stack">
-          {PHOTOS.map(({ src, alt }, i) => (
+          {PHOTOS.map(({ src, alt, position }, i) => (
             <div
               className="quote-card"
               key={src}
@@ -227,7 +227,7 @@ export function QuoteSection() {
               }}
             >
               <div className="quote-card__inner" style={{ aspectRatio: CARD_REST[i].ar }}>
-                <img src={src} alt={alt} draggable={false} loading="lazy" decoding="async" />
+                <img src={src} alt={alt} style={position ? { objectPosition: position } : undefined} draggable={false} loading="lazy" decoding="async" />
               </div>
               <span className="quote-card__grain" aria-hidden="true" />
             </div>

@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { foundationTiles, gallery, moments, partnerAnimeArt, sectionDescriptions, sectionTitles } from '@/lib/content';
+import { crewMembers, gallery, moments, partnerAnimeArt, sectionDescriptions, sectionTitles } from '@/lib/content';
 
 type Photo = { image: string; label: string };
 type SectionPage = { title: string; photos?: Photo[] };
@@ -15,7 +15,7 @@ const pages: Record<string, SectionPage> = {
   },
   foundation: {
     title: sectionTitles.foundation,
-    photos: foundationTiles.map((item) => ({ image: item.image, label: item.alt })),
+    photos: crewMembers.map((item) => ({ image: item.image, label: `${item.name} · ${item.role}` })),
   },
   partnerships: {
     title: sectionTitles.partnerships,

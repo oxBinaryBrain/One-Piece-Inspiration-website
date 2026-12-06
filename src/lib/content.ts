@@ -95,8 +95,8 @@ export const moments: Moment[] = [
 
 export const partnerAnimeArt = {
   kizaru: {
-    src: '/one-piece/partnerships/kizaru-light.webp',
-    alt: 'Kizaru in a gold pinstripe suit, kicking with a flash of light',
+    src: '/one-piece/partnerships/admirals-trio.webp',
+    alt: 'The three Marineford admirals in formation: Kizaru on the left, Sakazuki in the middle, and Aokiji on the right',
   },
   shanks: {
     src: '/one-piece/partnerships/shanks-profile.webp',
@@ -115,8 +115,8 @@ export const partnerAnimeArt = {
     alt: 'Three Grand Line Crunch cereal boxes featuring Zoro, Luffy, and Chopper',
   },
   uta: {
-    src: '/one-piece/partnerships/uta-three-poses.webp',
-    alt: 'Uta in colorful headphones, shown standing, waving, and singing into a microphone',
+    src: '/one-piece/partnerships/shanks-cutout.webp',
+    alt: 'Shanks in an open white shirt and black cape, cut out against the Grand Line stage',
   },
   zoro: {
     src: '/one-piece/partnerships/zoro-eyewear.webp',
@@ -134,8 +134,8 @@ export type Partner = {
 
 export const partners: Partner[] = [
   {
-    name: 'Kizaru',
-    mobile: [{ ...partnerAnimeArt.kizaru, x: -198.5, y: 156, w: 780, rot: 0 }],
+    name: 'Three Admirals',
+    mobile: [{ ...partnerAnimeArt.kizaru, x: -35, y: 300, w: 460, rot: 0 }],
   },
   {
     name: 'Shanks & Sanji',
@@ -157,19 +157,32 @@ export const partners: Partner[] = [
     mobile: [{ ...partnerAnimeArt.zoro, x: 14, y: 163, w: 364, rot: -2 }],
   },
   {
-    name: 'Uta',
-    mobile: [{ ...partnerAnimeArt.uta, x: -26, y: 187, w: 455, rot: 1 }],
+    name: 'Shanks',
+    mobile: [{ ...partnerAnimeArt.uta, x: 64, y: 187, w: 262, rot: 1 }],
   },
 ];
 
-export type FoundationTile = { image: string; alt: string; imagePosition: string };
+export type CrewMember = {
+  name: string;
+  role: string;
+  joined: string;
+  image: string;
+  imageAlt: string;
+  imagePosition: string;
+};
 
-export const foundationTiles: FoundationTile[] = [
-  { image: '/one-piece/foundation/luffy.webp', alt: 'Monkey D. Luffy', imagePosition: '50% 25%' },
-  { image: '/one-piece/foundation/zoro.webp', alt: 'Roronoa Zoro', imagePosition: '43% 37%' },
-  { image: '/one-piece/foundation/nami.webp', alt: 'Nami', imagePosition: '65% 39%' },
-  { image: '/one-piece/foundation/sanji.webp', alt: 'Sanji', imagePosition: '50% 30%' },
-  { image: '/one-piece/foundation/robin.webp', alt: 'Nico Robin', imagePosition: '50% 18%' },
+/* The Straw Hats in the order they joined: Luffy first, Jinbe last. */
+export const crewMembers: CrewMember[] = [
+  { name: 'Monkey D. Luffy', role: 'Captain', joined: 'Foosha Village · Romance Dawn', image: '/one-piece/foundation/luffy.webp', imageAlt: 'Monkey D. Luffy', imagePosition: '50% 25%' },
+  { name: 'Roronoa Zoro', role: 'Swordsman', joined: 'Shells Town · Romance Dawn', image: '/one-piece/foundation/zoro.webp', imageAlt: 'Roronoa Zoro', imagePosition: '43% 37%' },
+  { name: 'Nami', role: 'Navigator', joined: 'Cocoyashi Village · Arlong Park', image: '/one-piece/foundation/nami.webp', imageAlt: 'Nami', imagePosition: '65% 39%' },
+  { name: 'Usopp', role: 'Sniper', joined: 'Syrup Village', image: '/one-piece/usopp.jpg', imageAlt: 'Usopp', imagePosition: '50% 35%' },
+  { name: 'Sanji', role: 'Cook', joined: 'Baratie', image: '/one-piece/foundation/sanji.webp', imageAlt: 'Sanji', imagePosition: '50% 30%' },
+  { name: 'Tony Tony Chopper', role: 'Doctor', joined: 'Drum Island', image: '/one-piece/chopper.jpg', imageAlt: 'Tony Tony Chopper', imagePosition: '50% 40%' },
+  { name: 'Nico Robin', role: 'Archaeologist', joined: 'Alabasta', image: '/one-piece/foundation/robin.webp', imageAlt: 'Nico Robin', imagePosition: '50% 18%' },
+  { name: 'Franky', role: 'Shipwright', joined: 'Water 7', image: '/one-piece/franky.jpg', imageAlt: 'Franky', imagePosition: '50% 20%' },
+  { name: 'Brook', role: 'Musician', joined: 'Thriller Bark', image: '/one-piece/brook.jpg', imageAlt: 'Brook', imagePosition: '50% 35%' },
+  { name: 'Jinbe', role: 'Helmsman', joined: 'Fish-Man Island', image: '/one-piece/jinbe.jpg', imageAlt: 'Jinbe', imagePosition: '50% 25%' },
 ];
 
 export type GalleryItem = { image: string; caption: string; href: string; label?: string; imagePosition?: string };

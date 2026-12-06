@@ -47,7 +47,6 @@ export function SiteChrome() {
 
     if (pick('.quote-section', 'dark')) next = 'dark';
     if (pick('.partners-section', 'dark')) next = 'dark';
-    pick('.foundation', 'light');
     pick('.play', 'light');
     if (pick('.site-footer', 'dark')) next = 'dark';
 

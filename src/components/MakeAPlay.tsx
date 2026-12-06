@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
-import { gallery, sectionTitles } from '@/lib/content';
+import { crewMembers, sectionTitles } from '@/lib/content';
 import { ArrowUpRight } from './icons';
 
 /* Measured from the source rail (1440x900, scroll 15400): 16 cards cycle through
@@ -45,11 +45,14 @@ export function MakeAPlay() {
     let half = 0;
     let raf = 0;
     let paused = false;
+    let visible = false;
+    let lastApplied = Number.NaN;
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
     const measure = () => {
       half = track.scrollWidth / 2;
       offset = 0;
+      lastApplied = Number.NaN;
     };
 
     const apply = () => {
@@ -58,6 +61,7 @@ export function MakeAPlay() {
         while (offset > 0) offset -= half;
       }
       track.style.transform = `translate3d(${offset}px, 0, 0)`;
+      lastApplied = offset;
     };
 
     let prev = performance.now();
@@ -66,10 +70,12 @@ export function MakeAPlay() {
       const dt = Math.min(64, now - prev) / 1000;
       prev = now;
       if (!dragging) {
-        if (!paused && !reducedMotion.matches) offset -= PLAY_SPEED * dt;
+        if (visible && !paused && !reducedMotion.matches) offset -= PLAY_SPEED * dt;
         offset += velocity;
         velocity *= 0.94;
-        apply();
+        /* skip the style write entirely while offscreen or barely moving —
+           writing transforms at 120fps for an invisible rail just burns frames */
+        if (visible || Math.abs(offset - lastApplied) > 0.01) apply();
       }
     };
 
@@ -108,7 +114,10 @@ export function MakeAPlay() {
 
     const observer = new IntersectionObserver(
       (entries) => {
-        for (const entry of entries) paused = !entry.isIntersecting;
+        for (const entry of entries) {
+          visible = entry.isIntersecting;
+          paused = !entry.isIntersecting;
+        }
       },
       { threshold: 0.05 },
     );
@@ -147,11 +156,11 @@ export function MakeAPlay() {
         <div className="play__track" ref={trackRef}>
           {[0, 1].map((copy) => (
             <div className="play__group" key={copy} aria-hidden={copy === 1}>
-              {gallery.map((item, i) => {
+              {crewMembers.map((item, i) => {
                 const [w, h, tilt] = PLAY_CARDS[i % PLAY_CARDS.length];
                 return (
                   <div className="play-card" key={item.image}>
-                    <a href={item.href} aria-label={item.label ?? item.caption} tabIndex={copy === 1 ? -1 : undefined} draggable={false}>
+                    <a href="/foundation" aria-label={item.name} tabIndex={copy === 1 ? -1 : undefined} draggable={false}>
                       <div
                         className="play-card__frame"
                         style={{
@@ -161,9 +170,9 @@ export function MakeAPlay() {
                         }}
                       >
                         <div className="play-card__media">
-                          <img src={item.image} alt="" draggable={false} loading="lazy" decoding="async" style={{ objectPosition: item.imagePosition }} />
+                          <img src={item.name === 'Sanji' ? '/one-piece/sanji.jpg' : item.image} alt="" draggable={false} loading="lazy" decoding="async" style={{ objectPosition: item.name === 'Sanji' ? '70% 30%' : item.imagePosition }} />
                           <div className="play-card__cap">
-                            <p>{item.caption}</p>
+                            <p>{item.name}</p>
                             <ArrowUpRight width={18} height={18} />
                           </div>
                         </div>

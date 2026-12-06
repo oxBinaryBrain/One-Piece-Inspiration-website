@@ -9,6 +9,8 @@ const subscribers = new Set<Subscriber>();
 let raf = 0;
 let running = false;
 
+let lastFrameKey = '';
+
 function loop(time: number) {
   if (!subscribers.size) {
     running = false;
@@ -21,7 +23,14 @@ function loop(time: number) {
       vw: window.innerWidth / 100,
       time,
     };
-    subscribers.forEach((fn) => fn(frame));
+    /* every subscriber is driven purely by scroll position / viewport size, so
+       rAFs where nothing moved (idle, or between Lenis steps) are skipped instead
+       of forcing layout reads and style writes 120 times a second */
+    const key = `${frame.scrollY}|${frame.vh}|${frame.vw}`;
+    if (key !== lastFrameKey) {
+      lastFrameKey = key;
+      subscribers.forEach((fn) => fn(frame));
+    }
   }
   raf = requestAnimationFrame(loop);
 }
