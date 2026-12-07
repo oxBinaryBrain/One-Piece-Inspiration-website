@@ -2123,7 +2123,7 @@ a:hover > .roll > .roll__inner,
   .partners-scene__art--2 { width: calc(var(--vu) * 87.2); top: calc(50% + var(--vu) * 4.3); }
   .partners-scene__art--3 { width: calc(var(--vu) * 67.2); top: calc(50% - var(--vu) * 0.4); }
   .partners-scene__art--4 { width: calc(var(--vu) * 69.4); top: calc(50% + var(--vu) * 2.4); }
-  .partners-scene__art--5 { width: calc(var(--vu) * 42.7); top: calc(50% - var(--vu) * 0.7); }
+  .partners-scene__art--5 { width: calc(var(--vu) * 78); top: calc(50% + var(--vu) * 2.85); }
   .partners-scene__pair img {
     position: absolute;
     box-sizing: border-box;

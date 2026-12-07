@@ -98,13 +98,13 @@ export const partnerAnimeArt = {
     src: '/one-piece/partnerships/admirals-trio.webp',
     alt: 'The three Marineford admirals in formation: Kizaru on the left, Sakazuki in the middle, and Aokiji on the right',
   },
-  shanks: {
-    src: '/one-piece/partnerships/shanks-profile.webp',
-    alt: 'Shanks in grayscale profile with purple droplets on his face',
+  ace: {
+    src: '/one-piece/partnerships/ace-flame-emperor.webp',
+    alt: 'Portgas D. Ace wreathed in orange flame',
   },
-  sanji: {
-    src: '/one-piece/partnerships/sanji-interview.webp',
-    alt: 'Sanji wearing blue sunglasses and a green track jacket, holding a microphone',
+  sabo: {
+    src: '/one-piece/partnerships/sabo-black-dragon.webp',
+    alt: 'Sabo in his dark Revolutionary Army coat',
   },
   luffy: {
     src: '/one-piece/partnerships/luffy-wano.webp',
@@ -138,10 +138,10 @@ export const partners: Partner[] = [
     mobile: [{ ...partnerAnimeArt.kizaru, x: -35, y: 300, w: 460, rot: 0 }],
   },
   {
-    name: 'Shanks & Sanji',
+    name: 'Ace & Sabo',
     mobile: [
-      { ...partnerAnimeArt.shanks, x: 30, y: 261, w: 199, rot: -4 },
-      { ...partnerAnimeArt.sanji, x: 164, y: 262, w: 194, rot: 3 },
+      { ...partnerAnimeArt.ace, x: 30, y: 261, w: 199, rot: -4 },
+      { ...partnerAnimeArt.sabo, x: 164, y: 262, w: 194, rot: 3 },
     ],
   },
   {
@@ -158,7 +158,7 @@ export const partners: Partner[] = [
   },
   {
     name: 'Shanks',
-    mobile: [{ ...partnerAnimeArt.uta, x: 64, y: 187, w: 262, rot: 1 }],
+    mobile: [{ ...partnerAnimeArt.uta, x: 15, y: 200, w: 360, rot: 1 }],
   },
 ];
 

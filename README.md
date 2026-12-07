@@ -15,7 +15,7 @@ Scroll past Luffy’s portrait and the gold Gear Five card moves into **Signatur
 | --- | --- |
 | **Home Port** | A skippable intro montage and a muted anime reflection inside Luffy’s glasses. |
 | **Signature Moments** | Gold-framed cards for Gear Five, Zoro’s Nothing Happened, Sanji’s Ifrit Jambe, Robin’s I Want to Live, and Shanks Ends the War. Each opens its matching clip. |
-| **Grand Line** | Six featured compositions, from Kizaru’s kick to Uta’s portrait set. |
+| **Grand Line** | Six featured compositions, from Kizaru’s kick to Shanks’ stage art. |
 | **The Cast** | A draggable reel of the ten Straw Hats in tilted, ivory-colored frames — in the order they joined, Luffy first and Jinbe last. |
 
 The soundtrack starts when you turn on sound and pauses while a Signature Moments clip is open. The menu and video player support keyboard navigation, and reduced motion skips the intro and keeps the glasses reflection still.

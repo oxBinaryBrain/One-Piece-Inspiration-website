@@ -20,9 +20,11 @@ export function useLenis(enabled = true) {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     const instance = new Lenis({
-      duration: 1.15,
-      easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      /* lerp (not duration) gives the weighted, inertial glide Locomotive is known for:
+         each frame closes 8% of the remaining distance instead of following a fixed curve */
+      lerp: 0.08,
       smoothWheel: true,
+      wheelMultiplier: 1,
       touchMultiplier: 1.4,
     });
     lenis = instance;
